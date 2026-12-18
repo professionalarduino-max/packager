@@ -65,7 +65,7 @@
   const getDisplayedDashProjectURL = () => {
     const id = $projectId;
     if (!id) return '';
-    return `https://dashblocks.org/#${id}`;
+    return `https://professionalarduino-max.github.io/#${id}`;
   };
 
   const handleDashInput = (e) => {
@@ -197,7 +197,7 @@
 
       projectTitle = metadata.name;
 
-      const url = `https://api.dashblocks.org/get-project/${dashId}`;
+      const url = `https://yggkbnmgpekpidbvpkfk.supabase.co/functions/v1/api/get-project/${dashId}`;
       task.setProgressText($_('progress.loadingProjectData'));
       project = await (await loadProject.fromURL(url, progressCallback)).promise;
     } else if ($type === 'file') {
@@ -318,8 +318,8 @@
           message={$_('select.unsharedProjectsMore')}
           values={{
             link: {
-              text: 'https://docs.turbowarp.org/unshared-projects',
-              href: 'https://docs.turbowarp.org/unshared-projects',
+              text: 'https://professionalarduino-max.github.io/docs/unshared-projects',
+              href: 'https://professionalarduino-max.github.io/docs/unshared-projects',
               newTab: true
             }
           }}

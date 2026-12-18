@@ -62,10 +62,10 @@
     color-scheme: dark;
   }
   :global(a) {
-    color: blue;
+    color: #265c34;
   }
   :global([theme="dark"] a) {
-    color: #56b2ff;
+    color: #a9de6b;
   }
   :global(a:active) {
     color: red;
@@ -149,7 +149,7 @@
           values={{
             embedding: {
               text: $_('p4.description2-embedding'),
-              href: 'https://docs.turbowarp.org/embedding'
+              href: 'https://professionalarduino-max.github.io/docs/embedding'
             }
           }}
         />
@@ -236,7 +236,7 @@
       {/if}
     </div>
     <div>
-      <a href="https://docs.turbowarp.org/packager">{$_('p4.documentation')}</a>
+      <a href="https://professionalarduino-max.github.io/docs/packager/">{$_('p4.documentation')}</a>
     </div>
     <div>
       <SelectTheme />

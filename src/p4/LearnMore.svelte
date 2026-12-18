@@ -4,7 +4,7 @@
   export let slug;
   export let href;
 
-  const link = slug ? `https://docs.turbowarp.org/${slug}` : href;
+  const link = slug ? `https://professionalarduino-max.github.io/docs/${slug}` : href;
 </script>
 
 <style>

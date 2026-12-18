@@ -26,7 +26,7 @@ const getScratchProjectMetadata = async (id) => {
 const getProjectMetadata = async (id) => {
   try {
     const meta = await request({
-      url: `https://api.dashblocks.org/projects/${id}`,
+      url: `https://yggkbnmgpekpidbvpkfk.supabase.co/functions/v1/api/projects/${id}`,
       type: 'json'
     });
     return meta.project;

@@ -1,10 +1,18 @@
-name: Build
+name: Build and Deploy Packager
 
 on:
   push:
     branches: [ master ]
   pull_request:
     branches: [ master ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: "pages-packager"
+  cancel-in-progress: true
 
 jobs:
   build:
@@ -19,23 +27,26 @@ jobs:
         node-version: 22
         cache: 'npm'
     - name: Install dependencies
-      run: npm install
-    - name: Build
-      run: npm run build
+      run: npm install --legacy-peer-deps
     - name: Test
       run: npm test
     - name: Build website
+      env:
+        ENABLE_SERVICE_WORKER: "1"
+        NODE_OPTIONS: "--max-old-space-size=6144"
       run: |
         mkdir -p web
         npm run build-prod
-        cp -r dist/* web
-      env:
-        ENABLE_SERVICE_WORKER: "1"
+        cp -r dist/* web/
+        touch web/.nojekyll
     - name: Upload artifact
+      if: github.event_name != 'pull_request'
       uses: actions/upload-pages-artifact@v3
       with:
         path: ./web/
+
   deploy:
+    if: github.event_name != 'pull_request'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

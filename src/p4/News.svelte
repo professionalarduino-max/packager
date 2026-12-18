@@ -1,26 +1,34 @@
 <script>
   import Section from './Section.svelte';
-  const color = '#b117f8';
+  const color = '#357e46';
 </script>
 
 <style>
   .badge {
-    background-color: #b117f8;
-    border-bottom: 2px solid #6f0073;
-    color: white;
-    padding: 2px 5px;
-    border-radius: 4px;
+    background-color: #a9de6b;
+    border-bottom: 2px solid #357e46;
+    color: #082515;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 6px;
+  }
+  .links {
+    margin-top: 6px;
+    font-size: 0.9em;
   }
 </style>
 
 <Section accent={color}>
-  <div lang="en">
+  <div>
     <p>
-      <span class="badge">New!</span>
+      <span class="badge">JumpBlocks</span>
+      Convert JumpBlocks, Dash, TurboWarp, and Scratch projects into standalone HTML, ZIP, or desktop packages.
     </p>
-    <p>
-      By default, Electron apps will no longer be throttled when minimized or hidden.
-      There is an option to restore the old behavior.
+    <p class="links">
+      <a href="https://professionalarduino-max.github.io/">← JumpBlocks</a> ·
+      <a href="https://professionalarduino-max.github.io/unpackager/">Unpackager</a> ·
+      <a href="https://professionalarduino-max.github.io/extensions/">Extensions</a> ·
+      <a href="https://professionalarduino-max.github.io/docs/packager/">Docs</a>
     </p>
   </div>
 </Section>
