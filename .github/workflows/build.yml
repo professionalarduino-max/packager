@@ -27,7 +27,7 @@ jobs:
         node-version: 22
         cache: 'npm'
     - name: Install dependencies
-      run: npm install --legacy-peer-deps
+      run: npm install
     - name: Test
       run: npm test
     - name: Build website
