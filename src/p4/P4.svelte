@@ -236,7 +236,7 @@
       {/if}
     </div>
     <div>
-      <a href="https://professionalarduino-max.github.io/docs/packager/">{$_('p4.documentation')}</a>
+      <a href="https://professionalarduino-max.github.io/docs/packager">{$_('p4.documentation')}</a>
     </div>
     <div>
       <SelectTheme />

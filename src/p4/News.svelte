@@ -28,7 +28,7 @@
       <a href="https://professionalarduino-max.github.io/">← JumpBlocks</a> ·
       <a href="https://professionalarduino-max.github.io/unpackager/">Unpackager</a> ·
       <a href="https://professionalarduino-max.github.io/extensions/">Extensions</a> ·
-      <a href="https://professionalarduino-max.github.io/docs/packager/">Docs</a>
+      <a href="https://professionalarduino-max.github.io/docs/packager">Docs</a>
     </p>
   </div>
 </Section>
